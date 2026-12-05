@@ -1,6 +1,7 @@
 # Ops Desk
 
-A morning dashboard for the 30-day service usage snapshot in `public/service-usage.json`.
+
+A morning dashboard for the 30-day service usage snapshot in `public/service-usage.json`
 
 Run `npm install && npm run dev` from the repository root with Node.js 22 or newer, then open http://localhost:3000.
 
